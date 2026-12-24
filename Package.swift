@@ -60,7 +60,7 @@ let package = Package(
             name: "CHop",
             url:
                 "https://github.com/hopmesh/hop-sdk-apple/releases/download/v0.0.6/libhop.xcframework.zip",
-            checksum: "e30dbd6f1e80234ea7388ee1ec4a3b9fe44c4989d6d13bec72107f4b73976b2a"
+            checksum: "8d2dcf67e1748b5298d4065b795d4d85b2db450c1d0938a6ba7880bf084b1f90"
         ),
         .target(name: "Hop", dependencies: ["CHop", "HopContract"]),
         .executableTarget(name: "HopSmoke", dependencies: ["Hop"]),
